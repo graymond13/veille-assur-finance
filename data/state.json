@@ -1,10 +1,10 @@
 {
-  "last_run_at": "2026-12-16T17:38:22.706326+00:00",
-  "last_run_date": "2026-12-16",
+  "last_run_at": "2026-12-17T13:51:17.682973+00:00",
+  "last_run_date": "2026-12-17",
   "selected_count": 24,
-  "history_count": 4743,
+  "history_count": 4767,
   "fetched_candidates": 679,
-  "normalized_candidates": 133,
-  "dropped_as_already_seen": 31,
+  "normalized_candidates": 131,
+  "dropped_as_already_seen": 42,
   "source_count": 16
 }
